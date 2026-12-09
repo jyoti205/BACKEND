@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node ./pt-2/script.js",
-    "joy": "echo \"this is good\"",
+    "joy": "echo \"\u001b[95mRunning tests...\u001b[39m\" && node ./pt-2/script.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
